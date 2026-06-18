@@ -1,3 +1,7 @@
 node_modules/
+
+# Never commit real secrets — use .env.example as the template
 .env
+
+# macOS
 .DS_Store
